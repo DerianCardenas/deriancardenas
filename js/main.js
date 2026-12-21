@@ -5,7 +5,12 @@ const html = document.documentElement;
 const themeBtn = document.getElementById('theme-toggle');
 const themeIcon = document.getElementById('theme-icon');
 
-const savedTheme = localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+// The inline script in index.html applies the theme before first paint; this keeps both in sync.
+let savedTheme = null;
+try { savedTheme = localStorage.getItem('theme'); } catch (_) { /* Storage may be disabled. */ }
+if (savedTheme !== 'light' && savedTheme !== 'dark') {
+  savedTheme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+}
 html.setAttribute('data-theme', savedTheme);
 updateThemeIcon(savedTheme);
 
@@ -13,7 +18,7 @@ themeBtn.addEventListener('click', () => {
   const current = html.getAttribute('data-theme');
   const next = current === 'dark' ? 'light' : 'dark';
   html.setAttribute('data-theme', next);
-  localStorage.setItem('theme', next);
+  try { localStorage.setItem('theme', next); } catch (_) { /* Preference is kept for this visit only. */ }
   updateThemeIcon(next);
 });
 
@@ -25,11 +30,13 @@ function updateThemeIcon(theme) {
 // LANGUAGE TOGGLE (i18n)
 // =========================================
 const langBtn = document.getElementById('lang-toggle');
-let currentLang = localStorage.getItem('lang') || (navigator.language.startsWith('en') ? 'en' : 'es');
+let currentLang = null;
+try { currentLang = localStorage.getItem('lang'); } catch (_) { /* Storage may be disabled. */ }
+if (currentLang !== 'es' && currentLang !== 'en') currentLang = navigator.language.startsWith('en') ? 'en' : 'es';
 
 function setLanguage(lang) {
   currentLang = lang;
-  localStorage.setItem('lang', lang);
+  try { localStorage.setItem('lang', lang); } catch (_) { /* Preference is kept for this visit only. */ }
   document.documentElement.setAttribute('lang', lang);
   
   // Update button text
@@ -43,6 +50,10 @@ function setLanguage(lang) {
     }
   });
 
+  // Accessible names for icon-only controls.
+  langBtn.setAttribute('aria-label', i18nData[lang]['lang-toggle-label']);
+  themeBtn.setAttribute('aria-label', i18nData[lang]['theme-label']);
+  hamburger.setAttribute('aria-label', i18nData[lang]['menu-label']);
 
 }
 
@@ -152,6 +163,7 @@ filterBtns.forEach(btn => {
 // Formatos soportados: .png, .jpg, .jpeg, .webp
 // =========================================
 const PROJECT_IMAGES = {
+  'orbitalone':          [],
   'dsignr':              [],
   'sicrop':              [],
   'cod':                 [],

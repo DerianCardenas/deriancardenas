@@ -1,41 +1,63 @@
 <!DOCTYPE html>
-<html lang="es" data-theme="dark">
+<html lang="es" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Derian Alexis Cárdenas Mortera — Full Stack Developer</title>
-  <meta name="description" content="Portfolio de Derian Alexis Cárdenas Mortera, Full Stack Developer en BePartners (Vue 3, TypeScript, .NET, Laravel, PostgreSQL, Agentes de IA)." />
-  <meta name="keywords" content="Desarrollador Full Stack, Vue 3, .NET, Laravel, TypeScript, PostgreSQL, Agentes IA, BePartners, Veracruz, México" />
+  <title>Derian Alexis Cárdenas Mortera · Full Stack Developer</title>
+  <meta name="description" content="Portafolio de Derian Alexis Cárdenas Mortera, Full Stack Developer en BePartners. Sistemas gubernamentales y empresariales con Vue 3, TypeScript, C# / .NET, PostgreSQL y agentes de IA." />
   <meta name="author" content="Derian Alexis Cárdenas Mortera" />
+  <meta name="theme-color" content="#f5f6f8" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0f141a" media="(prefers-color-scheme: dark)" />
+  <link rel="canonical" href="https://deriancardenas.github.io/deriancardenas/" />
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Derian Alexis Cárdenas Mortera — Full Stack Developer" />
-  <meta property="og:description" content="Full Stack Developer especializado en Vue 3, TypeScript, .NET, Laravel, PostgreSQL y Agentes de IA en BePartners desde enero de 2023." />
-  <meta property="og:type" content="website" />
+  <meta property="og:type" content="profile" />
+  <meta property="og:url" content="https://deriancardenas.github.io/deriancardenas/" />
+  <meta property="og:title" content="Derian Alexis Cárdenas Mortera · Full Stack Developer" />
+  <meta property="og:description" content="Full Stack Developer en BePartners desde enero de 2023: Vue 3, TypeScript, C# / .NET, PostgreSQL y agentes de IA para el sector público y privado." />
+  <meta property="og:locale" content="es_MX" />
+  <meta property="og:locale:alternate" content="en_US" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Derian Alexis Cárdenas Mortera",
+    "jobTitle": "Full Stack Developer",
+    "worksFor": { "@type": "Organization", "name": "BePartners" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Veracruz", "addressCountry": "MX" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Instituto Tecnológico de Veracruz" },
+    "url": "https://deriancardenas.github.io/deriancardenas/",
+    "sameAs": [
+      "https://github.com/DerianCardenas",
+      "https://www.linkedin.com/in/derian-alexis-cardenas-mortera-329674171/"
+    ]
+  }
+  </script>
 
   <script>
     try {
       const preferredTheme = localStorage.getItem('theme');
       document.documentElement.dataset.theme = preferredTheme === 'light' || preferredTheme === 'dark'
-        ? preferredTheme : (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        ? preferredTheme : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
     } catch (_) { /* The default theme remains available when storage is disabled. */ }
   </script>
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-<a class="skip-link" href="#hero" data-i18n="skip">Saltar al contenido</a>
+<a class="skip-link" href="#main" data-i18n="skip">Saltar al contenido</a>
 
 <!-- =========================================
      NAVIGATION
      ========================================= -->
-<nav id="main-nav">
+<nav id="main-nav" aria-label="Principal">
   <div class="nav-inner">
-    <a href="#hero" class="nav-logo">DC.</a>
+    <a href="#hero" class="nav-logo">Derian Cárdenas</a>
 
     <ul class="nav-links" id="navigation">
       <li><a href="#projects" data-i18n="nav-projects">Proyectos</a></li>
@@ -47,13 +69,11 @@
     </ul>
 
     <div class="nav-actions">
-      <button class="lang-toggle" id="lang-toggle" aria-label="Cambiar idioma">
-        ES
-      </button>
-      <button class="theme-toggle" id="theme-toggle" aria-label="Cambiar tema">
+      <button type="button" class="lang-toggle" id="lang-toggle" aria-label="Switch to English">ES</button>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Cambiar entre tema claro y oscuro">
         <span id="theme-icon" class="material-symbols-outlined" aria-hidden="true">light_mode</span>
       </button>
-      <button class="hamburger" id="hamburger" aria-label="Menú" aria-controls="navigation" aria-expanded="false">
+      <button type="button" class="hamburger" id="hamburger" aria-label="Abrir menú" aria-controls="navigation" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
@@ -63,68 +83,61 @@
 <!-- =========================================
      HERO
      ========================================= -->
-<main>
+<main id="main">
 <section id="hero">
-  <div class="hero-bg">
-    <div class="hero-grid"></div>
-    <div class="hero-orb hero-orb-1"></div>
-    <div class="hero-orb hero-orb-2"></div>
-  </div>
-
   <div class="container">
     <div class="hero-content">
-      <div class="hero-badge" data-i18n="hero-badge">
-        <span class="dot"></span>
-        Full Stack Developer en BePartners
-      </div>
+      <p class="hero-kicker" data-i18n="hero-badge">Full Stack Developer · BePartners</p>
+      <h1 class="hero-name">Derian Alexis<br/>Cárdenas Mortera</h1>
+      <p class="hero-title" data-i18n="hero-role">Desarrollo sistemas web para procesos con reglas de negocio exigentes.</p>
+      <p class="hero-bio" data-i18n="hero-bio">Trabajo en BePartners desde enero de 2023 en trámites gubernamentales, gestión académica, firma electrónica, plataformas SaaS y agentes de IA. Participo en el ciclo completo de cada módulo: requerimientos, modelo de datos, API, interfaz, pruebas y puesta en producción.</p>
 
-      <p class="hero-eyebrow">DERIAN ALEXIS CÁRDENAS MORTERA</p>
-      <h1 class="hero-name" data-i18n="hero-heading">Desarrollo software.<br/><em>Resuelvo complejidad.</em></h1>
-
-      <p class="hero-title" data-i18n="hero-role">Full Stack Developer <span> / </span> SaaS & IA</p>
-
-      <p class="hero-bio" data-i18n="hero-bio">
-        Full Stack Developer en <strong>BePartners</strong> (desde enero de 2023). Especializado en <strong>Vue 3, TypeScript, C# / .NET, Laravel y PostgreSQL</strong>. Enfocado en sistemas con reglas de negocio complejas, arquitecturas SaaS y desarrollo agéntico con IA.
-      </p>
+      <dl class="hero-facts">
+        <div><dt data-i18n="fact-stack-label">Stack principal</dt><dd>Vue 3 · TypeScript · C# / .NET · PostgreSQL</dd></div>
+        <div><dt data-i18n="fact-location-label">Ubicación</dt><dd data-i18n="fact-location">Veracruz, México</dd></div>
+        <div><dt data-i18n="fact-availability-label">Disponibilidad</dt><dd data-i18n="fact-availability">Remoto, híbrido en CDMX o reubicación</dd></div>
+        <div><dt data-i18n="fact-languages-label">Idiomas</dt><dd data-i18n="fact-languages">Español nativo · Inglés B1</dd></div>
+      </dl>
 
       <div class="hero-actions">
-        <a href="#projects" class="btn-primary" id="hero-btn-projects" data-i18n="hero-btn-projects">
-          Ver proyectos <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
-        </a>
-        <a href="#contact" class="btn-secondary" id="hero-btn-contact" data-i18n="hero-btn-contact">
-          Contáctame
-        </a>
-      </div>
-
-      <div class="hero-socials">
-        <span data-i18n="hero-social-find">Encuéntrame en</span>
+        <a href="#projects" class="btn-primary" id="hero-btn-projects" data-i18n="hero-btn-projects">Ver proyectos</a>
+        <a href="#contact" class="btn-secondary" id="hero-btn-contact" data-i18n="hero-btn-contact">Contacto</a>
         <a href="https://github.com/DerianCardenas" target="_blank" rel="noopener" class="social-link" id="hero-github">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
           GitHub
         </a>
         <a href="https://www.linkedin.com/in/derian-alexis-cardenas-mortera-329674171/" target="_blank" rel="noopener" class="social-link" id="hero-linkedin">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
           LinkedIn
         </a>
       </div>
     </div>
-    <aside class="hero-profile">
-      <div class="profile-top"><span class="profile-monogram">dc<span>.</span></span><span class="profile-location">Veracruz, MX <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></span></div>
-      <p class="section-label" data-i18n="profile-label">ACTUALMENTE EN BEPARTNERS</p>
-      <h2 data-i18n="profile-title">De la lógica de negocio<br/>a software en producción.</h2>
-      <div class="profile-stack"><span>Vue 3</span><span>TypeScript</span><span>.NET</span><span>Laravel</span><span>PostgreSQL</span></div>
-      <div class="profile-metrics"><div><strong>3+</strong><span data-i18n="profile-years">años de experiencia</span></div><div><strong>9</strong><span data-i18n="profile-projects">proyectos trabajados</span></div></div>
-      <a href="#experience" class="profile-link" data-i18n="profile-link">Conoce mi trayectoria <span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></span></a>
+
+    <aside class="hero-profile" aria-labelledby="profile-title">
+      <p class="panel-label" data-i18n="profile-label">Actualmente</p>
+      <h2 id="profile-title" data-i18n="profile-title">Full Stack Developer en BePartners</h2>
+      <p class="profile-current" data-i18n="profile-current">Desarrollo OrbitalOne (Maeda-OS), una plataforma de operación logística con integraciones a Odoo y Webfleet, sobre .NET 10, PostgreSQL y Vue 3.</p>
+      <div class="profile-metrics">
+        <div><strong>2023</strong><span data-i18n="profile-years">inicio en BePartners</span></div>
+        <div><strong>10</strong><span data-i18n="profile-projects">proyectos documentados</span></div>
+      </div>
+      <ul class="profile-areas">
+        <li data-i18n="profile-area-1">Sector público: movilidad, educación y compras</li>
+        <li data-i18n="profile-area-2">SaaS multitenant y firma electrónica avanzada</li>
+        <li data-i18n="profile-area-3">Agentes de IA con confirmación humana</li>
+      </ul>
+      <a href="#experience" class="profile-link" data-i18n="profile-link">Ver trayectoria completa</a>
     </aside>
   </div>
 </section>
 
 <section id="projects">
   <div class="container">
-    <div class="projects-header fade-in">
+    <div class="projects-header section-head fade-in">
       <div>
         <p class="section-label" data-i18n="projects-label">Proyectos</p>
-        <h2 class="section-title" data-i18n="projects-title">Proyectos & Aportaciones Técnicas</h2>
+        <h2 class="section-title" data-i18n="projects-title">Proyectos y aportaciones</h2>
+        <p class="section-desc" data-i18n="projects-desc">Cada caso explica cómo funciona el sistema, qué parte desarrollé y qué quedó a cargo de otras personas del equipo. La mayoría son proyectos privados de clientes, por lo que no incluyen código ni capturas.</p>
       </div>
       <div class="project-filters">
         <button class="filter-btn active" data-filter="all" id="filter-all" data-i18n="filter-all">Todos</button>
@@ -135,15 +148,46 @@
 
     <div class="projects-grid">
 
-      <!-- 1. PRIORITARIO: SEMOV Edomex -->
+      <!-- 0. EN CURSO: OrbitalOne (Maeda-OS) -->
+      <article class="project-card fade-in visible" data-type="work" data-project="orbitalone">
+        <div class="proj-carousel-container"></div>
+        <div class="project-card-top">
+          <div class="project-card-tags">
+            <span class="tag-type tag-work" data-i18n="tag-work">Profesional</span>
+            <span class="tag-type tag-featured" data-i18n="tag-current">En curso</span>
+          </div>
+          <h3 class="project-title" data-i18n="proj-orbitalone-title">OrbitalOne (Maeda-OS) — Operación Logística</h3>
+          <div class="project-summary-box" data-i18n="proj-orbitalone-summary">Plataforma de operación logística y de flotilla para Transportes Maeda. Desarrollo módulos de planeación de servicios, gestión logística y rastreo GPS de unidades y operadores, con integraciones a Odoo y Webfleet.</div>
+          <div class="project-contribution"><h4 data-i18n="contribution-label">Mi aportación</h4><ul data-i18n="proj-orbitalone-highlights"><li>Planeación de servicios y gestión logística</li><li>Rastreo GPS de unidades y operadores con Webfleet</li><li>Control de concurrencia y pruebas de estrés en PostgreSQL</li></ul></div>
+          <details class="project-details"><summary data-i18n="project-details">Mi aportación y detalles técnicos</summary><p class="project-desc" data-i18n="proj-orbitalone-desc">
+            <strong>Cómo funciona el proyecto</strong><br/>OrbitalOne (Maeda-OS) concentra la operación logística de Transportes Maeda: la planeación de servicios, la gestión de la operación y el seguimiento de unidades y operadores. La plataforma se integra con Odoo como ERP y con Webfleet para el rastreo GPS.<br/><br/><strong>Qué hago y cómo lo implemento</strong><br/>• Desarrollo módulos de planeación de servicios, gestión logística y rastreo GPS de unidades y operadores, conectados con Odoo y Webfleet.<br/>• Construyo el backend en .NET 10 con ADO.NET y Npgsql sobre PostgreSQL 16 o superior. Las operaciones siguen un orden estricto de bloqueos (lock order) y pasan por guardas de validación; la concurrencia se verifica con pruebas de estrés.<br/>• Desarrollo las interfaces en Vue 3, TypeScript y PrimeVue a partir de especificaciones (Spec-Driven Development).<br/><br/><strong>Calidad y entrega</strong><br/>Los cambios se promueven por cuatro ambientes en Azure: desarrollo, QA, sandbox y producción. Las pruebas automatizadas combinan xUnit para el backend, pgTAP para la base de datos, Vitest para la lógica del frontend y Playwright para pruebas de extremo a extremo. El proyecto está en curso.
+          </p><div class="project-context"><h4 data-i18n="context-label">El reto y cómo lo abordé</h4><p data-i18n="proj-orbitalone-context">El backend controla la concurrencia con un orden fijo de bloqueos y guardas de validación, comprobados mediante pruebas de estrés. Las interfaces se construyen a partir de especificaciones y cada cambio pasa por cuatro ambientes antes de llegar a producción.</p></div></details>
+        </div>
+        <div class="project-tech">
+          <span>C# / .NET 10</span>
+          <span>ADO.NET / Npgsql</span>
+          <span>PostgreSQL</span>
+          <span>Vue 3</span>
+          <span>TypeScript</span>
+          <span>PrimeVue</span>
+          <span>Azure</span>
+          <span>Docker</span>
+        </div>
+        <div class="project-footer">
+          <span class="project-status" data-i18n="proj-developing">En desarrollo</span>
+          <span class="project-period" data-i18n="proj-orbitalone-period">Nov 2026 — actual</span>
+        </div>
+      </article>
+
+      <!-- 1. Destacado: SEMOV Edomex -->
       <article class="project-card fade-in visible" data-type="work" data-project="semov">
         <div class="proj-carousel-container"></div>
         <div class="project-card-top">
           <div class="project-card-tags">
             <span class="tag-type tag-work" data-i18n="tag-work">Profesional</span>
-            <span class="tag-type tag-featured" data-i18n="tag-featured"><span class="material-symbols-outlined" aria-hidden="true">star</span> Prioritario</span>
+            <span class="tag-type tag-featured" data-i18n="tag-featured">Destacado</span>
           </div>
-          <h3 class="project-title" data-i18n="proj-semov-title"><span class="material-symbols-outlined" aria-hidden="true">directions_car</span> SEMOV Edomex — Movilidad y Concesiones (2024–2025)</h3>
+          <h3 class="project-title" data-i18n="proj-semov-title">SEMOV Edomex — Movilidad y Concesiones</h3>
           <div class="project-summary-box" data-i18n="proj-semov-summary">Digitalización de trámites y expedientes de concesiones vehiculares para el Estado de México. El reto era atender 23 tipos de trámite con requisitos distintos y conectar la captura en ventanilla con las revisiones internas y la firma de responsables.</div>
           <div class="project-contribution"><h4 data-i18n="contribution-label">Mi aportación</h4><ul data-i18n="proj-semov-highlights"><li>Motor reutilizable para 23 tipos de trámite</li><li>Flujos, permisos y validaciones según rol y estado</li><li>Operación de transferencias, expedientes y concesiones</li></ul></div>
           <details class="project-details"><summary data-i18n="project-details">Mi aportación y detalles técnicos</summary><p class="project-desc" data-i18n="proj-semov-desc">
@@ -160,8 +204,8 @@
           <span>Clean Architecture</span>
         </div>
         <div class="project-footer">
-          <span class="project-link" style="cursor:default; opacity:0.6;" data-i18n="proj-private">Proyecto privado</span>
-          <span style="font-size:0.95rem; color:var(--text-subtle); margin-left:auto; align-self:center;">2024 — 2025</span>
+          <span class="project-status" data-i18n="proj-private">Proyecto privado</span>
+          <span class="project-period" data-i18n="proj-semov-period">Nov 2024 — Oct 2025</span>
         </div>
       </article>
 
@@ -171,9 +215,9 @@
         <div class="project-card-top">
           <div class="project-card-tags">
             <span class="tag-type tag-work" data-i18n="tag-work">Profesional</span>
-            <span class="tag-type tag-featured" data-i18n="tag-featured"><span class="material-symbols-outlined" aria-hidden="true">star</span> Prioritario</span>
+            <span class="tag-type tag-featured" data-i18n="tag-featured">Destacado</span>
           </div>
-          <h3 class="project-title" data-i18n="proj-sej-title"><span class="material-symbols-outlined" aria-hidden="true">school</span> SEJ Jalisco — Control Escolar y Gestión Académica (2023–2024)</h3>
+          <h3 class="project-title" data-i18n="proj-sej-title">SEJ Jalisco — Control Escolar y Gestión Académica</h3>
           <div class="project-summary-box" data-i18n="proj-sej-summary">Sistema académico y administrativo para la Secretaría de Educación de Jalisco. Mi trabajo conectó la organización territorial y escolar con la asignación docente, la captura de calificaciones y el registro de asistencias, mediante interfaces adaptadas al rol del usuario.</div>
           <div class="project-contribution"><h4 data-i18n="contribution-label">Mi aportación</h4><ul data-i18n="proj-sej-highlights"><li>Asignación docente sobre la jerarquía escolar completa</li><li>Flujos de calificaciones y asistencias</li><li>Autenticación y navegación adaptadas al rol</li></ul></div>
           <details class="project-details"><summary data-i18n="project-details">Mi aportación y detalles técnicos</summary><p class="project-desc" data-i18n="proj-sej-desc">
@@ -188,8 +232,8 @@
           <span>RBAC</span>
         </div>
         <div class="project-footer">
-          <span class="project-link" style="cursor:default; opacity:0.6;" data-i18n="proj-private">Proyecto privado</span>
-          <span style="font-size:0.95rem; color:var(--text-subtle); margin-left:auto; align-self:center;">2023 — 2024</span>
+          <span class="project-status" data-i18n="proj-private">Proyecto privado</span>
+          <span class="project-period" data-i18n="proj-sej-period">2023 — 2024</span>
         </div>
       </article>
 
@@ -199,9 +243,9 @@
         <div class="project-card-top">
           <div class="project-card-tags">
             <span class="tag-type tag-work" data-i18n="tag-work">Profesional</span>
-            <span class="tag-type tag-featured" data-i18n="tag-featured"><span class="material-symbols-outlined" aria-hidden="true">star</span> Prioritario</span>
+            <span class="tag-type tag-featured" data-i18n="tag-featured">Destacado</span>
           </div>
-          <h3 class="project-title" data-i18n="proj-sicrop-title"><span class="material-symbols-outlined" aria-hidden="true">memory</span> SICROP — Agentes de IA para Compras (2026)</h3>
+          <h3 class="project-title" data-i18n="proj-sicrop-title">SICROP — Agentes de IA para Compras</h3>
           <div class="project-summary-box" data-i18n="proj-sicrop-summary">Integración de agentes de IA en un sistema de compras existente. Desarrollé tres flujos complementarios: solicitudes por conversación, asistencia para negociar con proveedores y monitoreo programado de situaciones que requieren revisión humana.</div>
           <div class="project-contribution"><h4 data-i18n="contribution-label">Mi aportación</h4><ul data-i18n="proj-sicrop-highlights"><li>Orquestador TypeScript y herramientas MCP con contratos</li><li>IA limitada a datos verificados y confirmación humana</li><li>Evals, trazas y ejecución programada del monitor</li></ul></div>
           <details class="project-details"><summary data-i18n="project-details">Mi aportación y detalles técnicos</summary><p class="project-desc" data-i18n="proj-sicrop-desc">
@@ -218,8 +262,8 @@
           <span>Monitores Cron</span>
         </div>
         <div class="project-footer">
-          <span class="project-link" style="cursor:default; opacity:0.6;" data-i18n="proj-private">Proyecto privado</span>
-          <span style="font-size:0.95rem; color:var(--text-subtle); margin-left:auto; align-self:center;">2026</span>
+          <span class="project-status" data-i18n="proj-private">Proyecto privado</span>
+          <span class="project-period" data-i18n="proj-sicrop-period">Jun — Ago 2026</span>
         </div>
       </article>
 
@@ -229,9 +273,9 @@
         <div class="project-card-top">
           <div class="project-card-tags">
             <span class="tag-type tag-work" data-i18n="tag-work">Profesional</span>
-            <span class="tag-type tag-featured" data-i18n="tag-featured"><span class="material-symbols-outlined" aria-hidden="true">star</span> Prioritario</span>
+            <span class="tag-type tag-featured" data-i18n="tag-featured">Destacado</span>
           </div>
-          <h3 class="project-title" data-i18n="proj-cod-title"><span class="material-symbols-outlined" aria-hidden="true">mail</span> COD — Comunicaciones Oficiales Digitales (2026)</h3>
+          <h3 class="project-title" data-i18n="proj-cod-title">COD — Comunicaciones Oficiales Digitales</h3>
           <div class="project-summary-box" data-i18n="proj-cod-summary">Plataforma de comunicaciones oficiales y firma documental, en evolución de sistema monolítico a SaaS multitenant. Mi aportación se centró en ampliar los flujos de firma, compartir documentos con segundo factor y desarrollar herramientas de operación administrativa.</div>
           <div class="project-contribution"><h4 data-i18n="contribution-label">Mi aportación</h4><ul data-i18n="proj-cod-highlights"><li>SaaS multitenant con aislamiento por esquema</li><li>Firma FIEL/simple, múltiples slots y usuarios externos</li><li>Permisos por puesto, 2FA y bandejas compartidas</li></ul></div>
           <details class="project-details"><summary data-i18n="project-details">Mi aportación y detalles técnicos</summary><p class="project-desc" data-i18n="proj-cod-desc">
@@ -251,7 +295,7 @@
           <a href="https://cod.bepartners.mx/" target="_blank" rel="noopener" class="project-link demo" id="proj-cod-link" data-i18n="proj-product-site">
             Sitio del producto <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
           </a>
-          <span style="font-size:0.95rem; color:var(--text-subtle); margin-left:auto; align-self:center;">2026</span>
+          <span class="project-period" data-i18n="proj-cod-period">Ene — Jun 2026</span>
         </div>
       </article>
 
@@ -262,7 +306,7 @@
           <div class="project-card-tags">
             <span class="tag-type tag-work" data-i18n="tag-work">Profesional</span>
           </div>
-          <h3 class="project-title" data-i18n="proj-u3m-title"><span class="material-symbols-outlined" aria-hidden="true">school</span> U3M — ERP Universitario (2025–2026)</h3>
+          <h3 class="project-title" data-i18n="proj-u3m-title">U3M — ERP Universitario</h3>
           <div class="project-summary-box" data-i18n="proj-u3m-summary">ERP para una universidad privada, con procesos académicos y financieros relacionados entre sí. Implementé flujos completos de titulación y cobros, y trabajé en el rendimiento de pantallas clave optimizando su acceso a datos en PostgreSQL.</div>
           <div class="project-contribution"><h4 data-i18n="contribution-label">Mi aportación</h4><ul data-i18n="proj-u3m-highlights"><li>Titulación y cobros de principio a fin</li><li>Reglas de becas, descuentos, parcialidades y pagos</li><li>Pantallas clave de 6–8 s a cerca de 2 s</li></ul></div>
           <details class="project-details"><summary data-i18n="project-details">Mi aportación y detalles técnicos</summary><p class="project-desc" data-i18n="proj-u3m-desc">
@@ -277,8 +321,8 @@
           <span>SQL Profiling</span>
         </div>
         <div class="project-footer">
-          <span class="project-link" style="cursor:default; opacity:0.6;" data-i18n="proj-private">Proyecto privado</span>
-          <span style="font-size:0.95rem; color:var(--text-subtle); margin-left:auto; align-self:center;">2025 — 2026</span>
+          <span class="project-status" data-i18n="proj-private">Proyecto privado</span>
+          <span class="project-period" data-i18n="proj-u3m-period">Oct 2025 — Ene 2026</span>
         </div>
       </article>
 
@@ -289,7 +333,7 @@
           <div class="project-card-tags">
             <span class="tag-type tag-work" data-i18n="tag-work">Profesional</span>
           </div>
-          <h3 class="project-title" data-i18n="proj-sicsse-title"><span class="material-symbols-outlined" aria-hidden="true">account_balance</span> SICSSE — Compras y Almacenes SEJ (2023–2024)</h3>
+          <h3 class="project-title" data-i18n="proj-sicsse-title">SICSSE — Compras y Almacenes SEJ</h3>
           <div class="project-summary-box" data-i18n="proj-sicsse-summary">Sistema de compras y almacenes para el sector público. Diseñé el motor de aprobaciones multinivel y las bandejas de trabajo que permiten a compras, almacenes y jefaturas atender las tareas correspondientes a su papel dentro del proceso.</div>
           <div class="project-contribution"><h4 data-i18n="contribution-label">Mi aportación</h4><ul data-i18n="proj-sicsse-highlights"><li>Aprobaciones condicionadas por rol y estado</li><li>Bandejas configurables para compras y almacenes</li><li>Entradas, salidas, transferencias y activos fijos</li></ul></div>
           <details class="project-details"><summary data-i18n="project-details">Mi aportación y detalles técnicos</summary><p class="project-desc" data-i18n="proj-sicsse-desc">
@@ -303,8 +347,8 @@
           <span>Motor de Aprobaciones</span>
         </div>
         <div class="project-footer">
-          <span class="project-link" style="cursor:default; opacity:0.6;" data-i18n="proj-private">Proyecto privado</span>
-          <span style="font-size:0.95rem; color:var(--text-subtle); margin-left:auto; align-self:center;">2023 — 2024</span>
+          <span class="project-status" data-i18n="proj-private">Proyecto privado</span>
+          <span class="project-period" data-i18n="proj-sicsse-period">2023 — 2024</span>
         </div>
       </article>
 
@@ -315,7 +359,7 @@
           <div class="project-card-tags">
             <span class="tag-type tag-work" data-i18n="tag-work">Profesional</span>
           </div>
-          <h3 class="project-title" data-i18n="proj-dsignr-title"><span class="material-symbols-outlined" aria-hidden="true">palette</span> DSIGNR — SaaS para Impresión DTF (2026, en desarrollo)</h3>
+          <h3 class="project-title" data-i18n="proj-dsignr-title">DSIGNR — SaaS para Impresión DTF</h3>
           <div class="project-summary-box" data-i18n="proj-dsignr-summary">Plataforma SaaS de impresión DTF a la que me incorporé con el producto ya avanzado. Construí la nueva base de autenticación, planes y almacenamiento, además de herramientas de producción como Pliego, Clean y Halftone Studio.</div>
           <div class="project-contribution"><h4 data-i18n="contribution-label">Mi aportación</h4><ul data-i18n="proj-dsignr-highlights"><li>Autenticación propia, Stripe y permisos por plan</li><li>Biblioteca privada y catálogo sobre Cloudflare R2</li><li>Pliego automático, limpieza de color y semitonos</li></ul></div>
           <details class="project-details"><summary data-i18n="project-details">Mi aportación y detalles técnicos</summary><p class="project-desc" data-i18n="proj-dsignr-desc">
@@ -333,8 +377,8 @@
           <span>Web Workers</span>
         </div>
         <div class="project-footer">
-          <span class="project-link" style="cursor:default; opacity:0.6;" data-i18n="proj-developing">En desarrollo</span>
-          <span style="font-size:0.95rem; color:var(--text-subtle); margin-left:auto; align-self:center;">2026</span>
+          <span class="project-status" data-i18n="proj-developing">En desarrollo</span>
+          <span class="project-period" data-i18n="proj-dsignr-period">Ago 2026 — actual</span>
         </div>
       </article>
 
@@ -345,7 +389,7 @@
           <div class="project-card-tags">
             <span class="tag-type tag-work" data-i18n="tag-work">Profesional</span>
           </div>
-          <h3 class="project-title" data-i18n="proj-ganado-title"><span class="material-symbols-outlined" aria-hidden="true">work</span> Control Ganadero — Residencias Profesionales (Enero–Julio 2023)</h3>
+          <h3 class="project-title" data-i18n="proj-ganado-title">Control Ganadero — Residencias Profesionales</h3>
           <div class="project-summary-box" data-i18n="proj-ganado-summary">Sistema de gestión ganadera desarrollado durante mis residencias profesionales. Participé en los módulos de captura de pesaje, alimentación y ventas, y construí tableros en Vue 3 para facilitar el seguimiento de la operación por parte de la gerencia.</div>
           <div class="project-contribution"><h4 data-i18n="contribution-label">Mi aportación</h4><ul data-i18n="proj-ganado-highlights"><li>Interfaces para pesaje, alimentación y ventas</li><li>Captura operativa conectada con tableros gerenciales</li><li>Producto entregado y en uso por clientes</li></ul></div>
           <details class="project-details"><summary data-i18n="project-details">Mi aportación y detalles técnicos</summary><p class="project-desc" data-i18n="proj-ganado-desc">
@@ -359,8 +403,8 @@
           <span>Dashboards Gerenciales</span>
         </div>
         <div class="project-footer">
-          <span class="project-link" style="cursor:default; opacity:0.6;" data-i18n="proj-private">Proyecto privado</span>
-          <span style="font-size:0.95rem; color:var(--text-subtle); margin-left:auto; align-self:center;">Ene — Jul 2023</span>
+          <span class="project-status" data-i18n="proj-private">Proyecto privado</span>
+          <span class="project-period" data-i18n="proj-ganado-period">Ene — Jul 2023</span>
         </div>
       </article>
 
@@ -371,7 +415,7 @@
           <div class="project-card-tags">
             <span class="tag-type tag-personal" data-i18n="tag-personal">Personal</span>
           </div>
-          <h3 class="project-title" data-i18n="proj-efinance-title"><span class="material-symbols-outlined" aria-hidden="true">account_balance</span> EFINANCE — Dashboard de Finanzas Personales (Proyecto Personal)</h3>
+          <h3 class="project-title" data-i18n="proj-efinance-title">EFINANCE — Dashboard de Finanzas Personales</h3>
           <div class="project-summary-box" data-i18n="proj-efinance-summary">Aplicación personal de finanzas que desarrollo de extremo a extremo. Integra cuentas, movimientos, transferencias, presupuestos y metas con importadores bancarios en Vue 3, .NET 10 y PostgreSQL.</div>
           <div class="project-contribution"><h4 data-i18n="contribution-label">Mi aportación</h4><ul data-i18n="proj-efinance-highlights"><li>Movimientos y transferencias con integridad de saldos</li><li>Importación PDF, CSV, OFX, QIF, XML y JSON</li><li>Frontend, API CQRS, base de datos y pruebas</li></ul></div>
           <details class="project-details"><summary data-i18n="project-details">Mi aportación y detalles técnicos</summary><p class="project-desc" data-i18n="proj-efinance-desc">
@@ -387,8 +431,8 @@
           <span>Importadores bancarios</span>
         </div>
         <div class="project-footer">
-          <span class="project-link" style="cursor:default; opacity:0.6;" data-i18n="proj-developing">En desarrollo</span>
-          <span style="font-size:0.95rem; color:var(--text-subtle); margin-left:auto; align-self:center;">Proyecto Personal</span>
+          <span class="project-status" data-i18n="proj-developing">En desarrollo</span>
+          <span class="project-period" data-i18n="proj-efinance-period">Proyecto personal</span>
         </div>
       </article>
 
@@ -398,60 +442,100 @@
 
 <section id="experience">
   <div class="container">
-    <div class="fade-in">
+    <div class="section-head fade-in">
       <p class="section-label" data-i18n="exp-label">Trayectoria</p>
-      <h2 class="section-title" data-i18n="exp-title">Experiencia Laboral</h2>
+      <h2 class="section-title" data-i18n="exp-title">Experiencia profesional</h2>
     </div>
 
-    <!-- Timeline -->
     <div class="timeline">
-
-      <div class="timeline-item fade-in fade-in-delay-1">
+      <div class="timeline-item fade-in">
         <div class="timeline-card">
-          <p class="timeline-period" data-i18n="exp-period-bepartners"><span class="material-symbols-outlined" aria-hidden="true">work</span> Enero 2023 — Actualidad</p>
-          <h3 class="timeline-role" data-i18n="exp-role-bepartners">Full Stack Developer</h3>
-          <p class="timeline-company" data-i18n="exp-company-bepartners">BePartners · Veracruz</p>
-          <ul class="timeline-desc">
-            <li data-i18n="exp-desc-bepartners-1">Desarrollo de módulos críticos en Vue 3, TypeScript, .NET 9/10, Laravel y PostgreSQL para plataformas gubernamentales y empresariales</li>
-            <li data-i18n="exp-desc-bepartners-2">Diseño e implementación de agentes de IA autónomos (conversacionales, recomendadores de compras y monitores cron) usando Anthropic Claude API</li>
-            <li data-i18n="exp-desc-bepartners-3">Optimización profunda de consultas y stored procedures en PostgreSQL, reduciendo tiempos de carga de 6–8s a ~2s</li>
-            <li data-i18n="exp-desc-bepartners-4">Desarrollo de firmas digitales FIEL (iText7), arquitecturas SaaS multitenant (schema-per-tenant), 2FA y workflows complejos de aprobación</li>
-          </ul>
+          <div class="timeline-meta">
+            <p class="timeline-period" data-i18n="exp-period-bepartners">Enero 2023 — actualidad</p>
+            <h3 class="timeline-role" data-i18n="exp-role-bepartners">Full Stack Developer</h3>
+            <p class="timeline-company" data-i18n="exp-company-bepartners">BePartners · Veracruz, México</p>
+          </div>
+          <div class="timeline-body">
+            <p class="timeline-intro" data-i18n="exp-intro-bepartners">Desarrollo de sistemas web empresariales y gubernamentales para clientes del sector público y privado.</p>
+            <ul class="timeline-desc">
+              <li data-i18n="exp-desc-bepartners-1">Módulos de negocio en Vue 3, TypeScript, C# / .NET 9 y 10, Laravel y PostgreSQL para plataformas gubernamentales y empresariales.</li>
+              <li data-i18n="exp-desc-bepartners-5">Participación en el ciclo completo: levantamiento de requerimientos, pruebas automatizadas, despliegue por ambientes (desarrollo, QA, sandbox y producción) y capacitación a usuarios.</li>
+              <li data-i18n="exp-desc-bepartners-4">Firma electrónica avanzada FIEL con iText7, SaaS multitenant con aislamiento por esquema, segundo factor de autenticación y flujos de aprobación por rol y estado.</li>
+              <li data-i18n="exp-desc-bepartners-3">Optimización de consultas y procedimientos almacenados en PostgreSQL; en pantallas clave de U3M, la carga bajó de 6–8 s a cerca de 2 s.</li>
+              <li data-i18n="exp-desc-bepartners-2">Integración de agentes de IA con Anthropic Claude API en un sistema de compras existente, con cálculos deterministas y confirmación humana antes de cualquier escritura.</li>
+            </ul>
+
+            <h4 class="timeline-subtitle" data-i18n="exp-projects-title">Proyectos en BePartners</h4>
+            <table class="project-timeline">
+              <caption class="visually-hidden" data-i18n="exp-projects-caption">Proyectos en BePartners por periodo</caption>
+              <thead><tr><th scope="col" data-i18n="exp-col-period">Periodo</th><th scope="col" data-i18n="exp-col-project">Proyecto</th><th scope="col" data-i18n="exp-col-scope">Ámbito</th></tr></thead>
+              <tbody>
+                <tr><td data-i18n="proj-orbitalone-period">Nov 2026 — actual</td><td>OrbitalOne (Maeda-OS)</td><td data-i18n="exp-scope-orbitalone">Operación logística y rastreo GPS</td></tr>
+                <tr><td data-i18n="proj-dsignr-period">Ago 2026 — actual</td><td>DSIGNR</td><td data-i18n="exp-scope-dsignr">SaaS de diseño e impresión DTF</td></tr>
+                <tr><td data-i18n="proj-sicrop-period">Jun — Ago 2026</td><td>SICROP</td><td data-i18n="exp-scope-sicrop">Agentes de IA para compras</td></tr>
+                <tr><td data-i18n="proj-cod-period">Ene — Jun 2026</td><td>COD</td><td data-i18n="exp-scope-cod">Comunicaciones oficiales y firma FIEL</td></tr>
+                <tr><td data-i18n="proj-u3m-period">Oct 2025 — Ene 2026</td><td>U3M</td><td data-i18n="exp-scope-u3m">ERP universitario: titulación y cobros</td></tr>
+                <tr><td data-i18n="proj-semov-period">Nov 2024 — Oct 2025</td><td>SEMOV Edomex</td><td data-i18n="exp-scope-semov">Trámites y concesiones vehiculares</td></tr>
+                <tr><td data-i18n="proj-sicsse-period">2023 — 2024</td><td>SICSSE</td><td data-i18n="exp-scope-sicsse">Compras y almacenes del sector público</td></tr>
+                <tr><td data-i18n="proj-sej-period">2023 — 2024</td><td>SEJ Jalisco</td><td data-i18n="exp-scope-sej">Control escolar y asignación docente</td></tr>
+              </tbody>
+            </table>
+          </div>
         </div>
       </div>
 
     </div>
 
-    <!-- Community & Extracurricular -->
-    <div class="fade-in" style="margin-top: 3rem;">
-      <p class="section-label" data-i18n="comm-label">Comunidad & Educación</p>
+    <div class="subsection fade-in">
+      <p class="section-label" data-i18n="comm-label">Comunidad y docencia</p>
     </div>
-    <div class="timeline" style="margin-top: 1.5rem;">
-
-      <div class="timeline-item fade-in fade-in-delay-1">
+    <div class="timeline">
+      <div class="timeline-item fade-in">
         <div class="timeline-card">
-          <p class="timeline-period" data-i18n="comm-period-codti"><span class="material-symbols-outlined" aria-hidden="true">language</span> 2018 — 2023</p>
-          <h3 class="timeline-role" data-i18n="comm-role-codti">Cofundador & Tutor de Desarrollo Web</h3>
-          <p class="timeline-company" data-i18n="comm-company-codti">CodTI-Web · Instituto Tecnológico de Veracruz</p>
-          <ul class="timeline-desc">
-            <li data-i18n="comm-desc-codti-1">Cofundé y lideré la comunidad de desarrollo web del ITV, impartiendo talleres y mentorías a +100 estudiantes</li>
-            <li data-i18n="comm-desc-codti-2">Participación en programación competitiva en la Copa de Programación TECNM a nivel nacional</li>
-          </ul>
+          <div class="timeline-meta">
+            <p class="timeline-period" data-i18n="comm-period-codti">2018 — 2023</p>
+            <h3 class="timeline-role" data-i18n="comm-role-codti">Cofundador y tutor de desarrollo web</h3>
+            <p class="timeline-company" data-i18n="comm-company-codti">CodTI-Web · Instituto Tecnológico de Veracruz</p>
+          </div>
+          <div class="timeline-body">
+            <ul class="timeline-desc">
+              <li data-i18n="comm-desc-codti-1">Cofundé y coordiné la comunidad de desarrollo web del ITV, con talleres y mentorías para más de 100 estudiantes.</li>
+              <li data-i18n="comm-desc-codti-2">Participación en la Copa Nacional de Programación Competitiva del TecNM.</li>
+            </ul>
+          </div>
         </div>
       </div>
-
+      <div class="timeline-item fade-in">
+        <div class="timeline-card">
+          <div class="timeline-meta">
+            <p class="timeline-period" data-i18n="comm-period-palprog">Ago 2021 — Dic 2022</p>
+            <h3 class="timeline-role" data-i18n="comm-role-palprog">Tutor de programación</h3>
+            <p class="timeline-company">PALPROG</p>
+          </div>
+          <div class="timeline-body">
+            <ul class="timeline-desc">
+              <li data-i18n="comm-desc-palprog-1">Asesoría académica en Java y Python para más de 30 alumnos.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
     </div>
 
-    <!-- Education -->
-    <div class="fade-in" style="margin-top: 3rem;">
-      <p class="section-label" data-i18n="edu-label">Educación</p>
-    </div>
-    <div class="edu-grid">
-      <div class="edu-card fade-in fade-in-delay-1">
-        <div class="edu-icon"><span class="material-symbols-outlined" aria-hidden="true">school</span></div>
-        <h3 class="edu-degree" data-i18n="edu-degree">Ingeniería en Sistemas Computacionales</h3>
-        <p class="edu-school" data-i18n="edu-school">Instituto Tecnológico de Veracruz</p>
-        <p class="edu-year" data-i18n="edu-year">2018 — 2023</p>
+    <div class="edu-lang-grid">
+      <div class="fade-in">
+        <p class="section-label" data-i18n="edu-label">Educación</p>
+        <div class="edu-card">
+          <h3 class="edu-degree" data-i18n="edu-degree">Ingeniería en Sistemas Computacionales</h3>
+          <p class="edu-school" data-i18n="edu-school">Instituto Tecnológico de Veracruz</p>
+          <p class="edu-year" data-i18n="edu-year">2018 — 2023</p>
+        </div>
+      </div>
+      <div class="fade-in">
+        <p class="section-label" data-i18n="lang-label">Idiomas</p>
+        <dl class="lang-list">
+          <div><dt data-i18n="lang-es">Español</dt><dd data-i18n="lang-es-level">Nativo</dd></div>
+          <div><dt data-i18n="lang-en">Inglés</dt><dd data-i18n="lang-en-level">B1 (intermedio). Lectura técnica, documentación y código en inglés a diario.</dd></div>
+        </dl>
       </div>
     </div>
   </div>
@@ -459,96 +543,59 @@
 
 <section id="skills">
   <div class="container">
-    <div class="fade-in">
-      <p class="section-label" data-i18n="skills-label">Tech Stack</p>
-      <h2 class="section-title" data-i18n="skills-title">Habilidades & Herramientas</h2>
-      <p class="section-desc" data-i18n="skills-desc">
-        Tecnologías empresariales y agénticas que utilizo en proyectos de producción.
-      </p>
+    <div class="section-head fade-in">
+      <p class="section-label" data-i18n="skills-label">Habilidades</p>
+      <h2 class="section-title" data-i18n="skills-title">Tecnologías y herramientas</h2>
+      <p class="section-desc" data-i18n="skills-desc">Herramientas que he utilizado en proyectos entregados o en curso. Los casos de la sección de proyectos explican en qué contexto se aplicó cada una.</p>
     </div>
 
     <div class="skills-grid">
-      <!-- Frontend -->
-      <div class="skill-category fade-in fade-in-delay-1">
-        <div class="skill-cat-header">
-          <div class="skill-cat-icon"><span class="material-symbols-outlined" aria-hidden="true">palette</span></div>
-          <span class="skill-cat-name" data-i18n="skills-cat-fe">Frontend</span>
-        </div>
+      <div class="skill-category fade-in">
+        <h3 class="skill-cat-name" data-i18n="skills-cat-fe">Frontend</h3>
         <div class="skill-tags">
-          <span class="skill-tag">Vue.js 3</span>
-          <span class="skill-tag">TypeScript</span>
-          <span class="skill-tag">Composition API</span>
-          <span class="skill-tag">Pinia</span>
-          <span class="skill-tag">Quasar</span>
-          <span class="skill-tag">React 19</span>
-          <span class="skill-tag">Next.js 16</span>
-          <span class="skill-tag">PrimeVue</span>
-          <span class="skill-tag">Tailwind CSS v4</span>
+          <span class="skill-tag">Vue.js 3</span><span class="skill-tag">TypeScript</span><span class="skill-tag">Composition API</span><span class="skill-tag">Pinia</span><span class="skill-tag">Quasar</span><span class="skill-tag">PrimeVue</span><span class="skill-tag">React</span><span class="skill-tag">Next.js</span><span class="skill-tag">Tailwind CSS</span>
         </div>
       </div>
-
-      <!-- Backend -->
-      <div class="skill-category fade-in fade-in-delay-2">
-        <div class="skill-cat-header">
-          <div class="skill-cat-icon"><span class="material-symbols-outlined" aria-hidden="true">settings</span></div>
-          <span class="skill-cat-name" data-i18n="skills-cat-be">Backend</span>
-        </div>
+      <div class="skill-category fade-in">
+        <h3 class="skill-cat-name" data-i18n="skills-cat-be">Backend</h3>
         <div class="skill-tags">
-          <span class="skill-tag">C# / .NET (9/10)</span>
-          <span class="skill-tag">ADO.NET</span>
-          <span class="skill-tag">Laravel 10 / PHP</span>
-          <span class="skill-tag">Fastify 5</span>
-          <span class="skill-tag">Node.js</span>
-          <span class="skill-tag">APIs RESTful</span>
+          <span class="skill-tag">C# / .NET 9 y 10</span><span class="skill-tag">ASP.NET Core</span><span class="skill-tag">Entity Framework Core</span><span class="skill-tag">ADO.NET / Npgsql</span><span class="skill-tag">CQRS / MediatR</span><span class="skill-tag">PHP / Laravel 10</span><span class="skill-tag">Node.js</span><span class="skill-tag">Fastify</span><span class="skill-tag">Express</span><span class="skill-tag" data-i18n="skill-rest">APIs REST</span>
         </div>
       </div>
-
-      <!-- Datos & Arquitectura -->
-      <div class="skill-category fade-in fade-in-delay-3">
-        <div class="skill-cat-header">
-          <div class="skill-cat-icon"><span class="material-symbols-outlined" aria-hidden="true">database</span></div>
-          <span class="skill-cat-name" data-i18n="skills-cat-db">Datos & Arquitectura</span>
-        </div>
+      <div class="skill-category fade-in">
+        <h3 class="skill-cat-name" data-i18n="skills-cat-db">Datos y arquitectura</h3>
         <div class="skill-tags">
-          <span class="skill-tag">PostgreSQL 17</span>
-          <span class="skill-tag">MySQL</span>
-          <span class="skill-tag">Stored Procedures</span>
-          <span class="skill-tag">Optimización SQL</span>
-          <span class="skill-tag">Prisma 6 (ORM)</span>
-          <span class="skill-tag">Multitenancy (Schema-per-tenant)</span>
-          <span class="skill-tag">Clean Architecture</span>
+          <span class="skill-tag">PostgreSQL 17</span><span class="skill-tag">MySQL</span><span class="skill-tag" data-i18n="skill-sp">Procedimientos almacenados</span><span class="skill-tag" data-i18n="skill-sql">Optimización de consultas</span><span class="skill-tag">Prisma</span><span class="skill-tag">Supabase</span><span class="skill-tag" data-i18n="skill-tenancy">Multitenancy por esquema</span><span class="skill-tag">Clean Architecture</span>
         </div>
       </div>
-
-      <!-- Cloud & Tools -->
-      <div class="skill-category fade-in fade-in-delay-1">
-        <div class="skill-cat-header">
-          <div class="skill-cat-icon"><span class="material-symbols-outlined" aria-hidden="true">cloud</span></div>
-          <span class="skill-cat-name" data-i18n="skills-cat-devops">Cloud & Tools</span>
-        </div>
+      <div class="skill-category fade-in">
+        <h3 class="skill-cat-name" data-i18n="skills-cat-devops">Cloud y entrega</h3>
         <div class="skill-tags">
-          <span class="skill-tag">Cloudflare R2</span>
-          <span class="skill-tag">Azure</span>
-          <span class="skill-tag">Stripe</span>
-          <span class="skill-tag">iText7 (FIEL)</span>
-          <span class="skill-tag">Docker</span>
-          <span class="skill-tag">Git / GitFlow</span>
+          <span class="skill-tag">Azure</span><span class="skill-tag">AWS S3</span><span class="skill-tag">Cloudflare R2</span><span class="skill-tag">Docker</span><span class="skill-tag">GitHub Actions</span><span class="skill-tag">Git / GitFlow</span><span class="skill-tag" data-i18n="skill-envs">Ambientes dev, QA, sandbox y producción</span>
         </div>
       </div>
-
-      <!-- IA & Agentes -->
-      <div class="skill-category fade-in fade-in-delay-2">
-        <div class="skill-cat-header">
-          <div class="skill-cat-icon"><span class="material-symbols-outlined" aria-hidden="true">memory</span></div>
-          <span class="skill-cat-name" data-i18n="skills-cat-ai">IA & Agentes</span>
-        </div>
+      <div class="skill-category fade-in">
+        <h3 class="skill-cat-name" data-i18n="skills-cat-testing">Pruebas</h3>
         <div class="skill-tags">
-          <span class="skill-tag">Agentes de IA</span>
-          <span class="skill-tag">Human-in-the-Loop</span>
-          <span class="skill-tag">Agentes Cron</span>
-          <span class="skill-tag">Anthropic Claude API</span>
-          <span class="skill-tag">Prompting Avanzado</span>
-          <span class="skill-tag">Workflows Conversacionales</span>
+          <span class="skill-tag">xUnit</span><span class="skill-tag">Vitest</span><span class="skill-tag">Playwright</span><span class="skill-tag">pgTAP</span><span class="skill-tag" data-i18n="skill-stress">Pruebas de estrés y concurrencia</span>
+        </div>
+      </div>
+      <div class="skill-category fade-in">
+        <h3 class="skill-cat-name" data-i18n="skills-cat-ai">IA aplicada</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Anthropic Claude API</span><span class="skill-tag">OpenAI API</span><span class="skill-tag">MCP</span><span class="skill-tag">Human-in-the-Loop</span><span class="skill-tag" data-i18n="skill-cron">Agentes programados (cron)</span><span class="skill-tag">Claude Code</span><span class="skill-tag">Spec-Driven Development</span>
+        </div>
+      </div>
+      <div class="skill-category fade-in">
+        <h3 class="skill-cat-name" data-i18n="skills-cat-integrations">Integraciones</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Stripe</span><span class="skill-tag">FIEL / iText7</span><span class="skill-tag">MailKit</span><span class="skill-tag">Odoo</span><span class="skill-tag">Webfleet</span><span class="skill-tag">Google OAuth</span>
+        </div>
+      </div>
+      <div class="skill-category fade-in">
+        <h3 class="skill-cat-name" data-i18n="skills-cat-practices">Métodos</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Scrum</span><span class="skill-tag">Jira</span><span class="skill-tag" data-i18n="skill-docs">Documentación técnica</span><span class="skill-tag" data-i18n="skill-training">Capacitación a usuarios</span>
         </div>
       </div>
     </div>
@@ -558,54 +605,28 @@
 <section id="about">
   <div class="container">
     <div class="about-grid">
-      <!-- Left: Text -->
       <div class="fade-in">
-        <p class="section-label" data-i18n="about-label">Perfil Profesional</p>
-        <h2 class="section-title" data-i18n="about-title">Desarrollador Full Stack<br/>con enfoque en sistemas complejos & IA</h2>
+        <p class="section-label" data-i18n="about-label">Perfil</p>
+        <h2 class="section-title" data-i18n="about-title">Cómo trabajo</h2>
         <div class="about-text">
-          <p data-i18n="about-p1">
-            Soy <strong>Derian Alexis Cárdenas Mortera</strong>, desarrollador Full Stack en BePartners desde enero de 2023. Mi trabajo diario abarca la construcción de plataformas empresariales, SaaS multitenant y módulos agénticos con IA.
-          </p>
-          <p data-i18n="about-p2">
-            Manejo un stack principal compuesto por <strong>Vue 3, TypeScript, C# / .NET, Laravel y PostgreSQL</strong>. Me apasionan los sistemas con lógica de negocio exigente, optimización profunda de consultas/stored procedures y flujos documentales con firma digital.
-          </p>
-          <p data-i18n="about-p3">
-            Mi proyecto personal actual es <strong>EFINANCE</strong>, una aplicación para gestión de finanzas personales e importación de estados de cuenta desarrollada con Vue 3, TypeScript, .NET 10 y PostgreSQL.
-          </p>
+          <p data-i18n="about-p1">Soy <strong>Derian Alexis Cárdenas Mortera</strong>, ingeniero en Sistemas Computacionales por el Instituto Tecnológico de Veracruz y desarrollador Full Stack en BePartners desde enero de 2023.</p>
+          <p data-i18n="about-p2">La mayor parte de mi trabajo ocurre donde las reglas del negocio son estrictas: un trámite que cambia de responsable según su estado, una firma que debe aplicarse en el orden correcto o un saldo que no puede quedar inconsistente. Mi stack principal es <strong>Vue 3, TypeScript, C# / .NET y PostgreSQL</strong>, con experiencia en Laravel, React y Next.js.</p>
+          <p data-i18n="about-p3">Fuera del trabajo desarrollo <strong>EFINANCE</strong>, una aplicación de finanzas personales con Vue 3, .NET 10 y PostgreSQL que importa estados de cuenta en PDF y otros formatos.</p>
         </div>
       </div>
 
-      <!-- Right: Vibe Card + Stats -->
-      <div class="fade-in fade-in-delay-2">
+      <div class="fade-in">
         <div class="vibe-card">
-          <div class="vibe-card-icon"><span class="material-symbols-outlined" aria-hidden="true">memory</span></div>
-          <h3 data-i18n="vibe-title">Desarrollo Agéntico & IA Generativa</h3>
-          <p data-i18n="vibe-p1">
-            Diseño e implemento agentes de IA autónomos (conversacionales, asistentes de negociación y monitores cron) integrados a sistemas existentes mediante Anthropic Claude API.
-          </p>
-          <br/>
-          <p data-i18n="vibe-p2">
-            Uso herramientas avanzadas como multiplicadores de productividad, manteniendo absoluto rigor técnico en arquitectura Clean, componentes modulares y optimización SQL.
-          </p>
+          <h3 data-i18n="vibe-title">IA aplicada con controles</h3>
+          <p data-i18n="vibe-p1">He integrado agentes de IA en sistemas existentes con una regla constante: los cálculos y las validaciones se ejecutan en endpoints deterministas, y cualquier acción que modifica datos requiere confirmación humana.</p>
+          <p data-i18n="vibe-p2">En el desarrollo diario uso Claude Code con Spec-Driven Development. La especificación, las pruebas y la revisión de código siguen siendo el punto de control antes de entregar.</p>
         </div>
 
         <div class="about-stats">
-          <div class="stat-card">
-            <span class="stat-number">3+</span>
-            <span class="stat-label" data-i18n="stat-exp">Años en BePartners</span>
-          </div>
-          <div class="stat-card">
-            <span class="stat-number">4+</span>
-            <span class="stat-label" data-i18n="stat-proj">Proyectos en producción</span>
-          </div>
-          <div class="stat-card">
-            <span class="stat-number">.NET</span>
-            <span class="stat-label" data-i18n="stat-be">Backend (.NET / Laravel)</span>
-          </div>
-          <div class="stat-card">
-            <span class="stat-number">Vue 3</span>
-            <span class="stat-label" data-i18n="stat-fe">Frontend (Vue 3 / TS)</span>
-          </div>
+          <div class="stat-card"><span class="stat-number">2023</span><span class="stat-label" data-i18n="stat-exp">Inicio en BePartners</span></div>
+          <div class="stat-card"><span class="stat-number">4+</span><span class="stat-label" data-i18n="stat-proj">Proyectos en producción</span></div>
+          <div class="stat-card"><span class="stat-number">.NET</span><span class="stat-label" data-i18n="stat-be">Backend (.NET / Laravel)</span></div>
+          <div class="stat-card"><span class="stat-number">Vue 3</span><span class="stat-label" data-i18n="stat-fe">Frontend (Vue 3 / TS)</span></div>
         </div>
       </div>
     </div>
@@ -614,148 +635,88 @@
 
 <section id="certifications">
   <div class="container">
-    <div class="fade-in">
-      <p class="section-label" data-i18n="certs-label">Logros & Formación</p>
-      <h2 class="section-title" data-i18n="certs-title">Certificados & Reconocimientos</h2>
-      <p class="section-desc" data-i18n="certs-desc">Certificaciones activas, competencias y formación profesional continua.</p>
+    <div class="section-head fade-in">
+      <p class="section-label" data-i18n="certs-label">Formación</p>
+      <h2 class="section-title" data-i18n="certs-title">Certificados y reconocimientos</h2>
+      <p class="section-desc" data-i18n="certs-desc">Cada certificado enlaza al documento original cuando está disponible.</p>
     </div>
 
-    <!-- Reconocimientos de competencia -->
-    <div class="certs-divider fade-in"><span data-i18n="certs-cat-comp"><span class="material-symbols-outlined" aria-hidden="true">trophy</span> Competencias & Plataformas</span></div>
+    <h3 class="certs-divider fade-in" data-i18n="certs-cat-comp">Competencias y plataformas</h3>
     <div class="certs-grid">
-
-      <div class="cert-card fade-in fade-in-delay-1">
-        <div class="cert-icon"><span class="material-symbols-outlined" aria-hidden="true">code</span></div>
-        <div class="cert-body">
-          <span class="cert-badge-platform">HackerRank</span>
-          <p class="cert-name">Problem Solving (Basic)</p>
-          <p class="cert-issuer">HackerRank</p>
-          <span class="cert-date">Actualidad</span><br/>
-          <a href="https://www.hackerrank.com/certificates/93196b7df634" target="_blank" rel="noopener" class="cert-link" style="margin-top:0.5rem;" data-i18n="cert-view">
-            Ver certificado <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
-          </a>
-        </div>
+      <div class="cert-card fade-in">
+        <span class="cert-badge-platform">HackerRank</span>
+        <p class="cert-name">Problem Solving (Basic)</p>
+        <p class="cert-issuer">HackerRank</p>
+        <a href="https://www.hackerrank.com/certificates/93196b7df634" target="_blank" rel="noopener" class="cert-link" data-i18n="cert-view">Ver certificado</a>
       </div>
-
-      <div class="cert-card fade-in fade-in-delay-2">
-        <div class="cert-icon"><span class="material-symbols-outlined" aria-hidden="true">trophy</span></div>
-        <div class="cert-body">
-          <span class="cert-badge-contest" data-i18n="cert-contest-place">Lugar #20</span>
-          <p class="cert-name">TECNM Coding Cup 2020</p>
-          <p class="cert-issuer">Tecnológico Nacional de México</p>
-          <span class="cert-date">Noviembre 2019</span><br/>
-          <small style="color:var(--text-subtle); font-size:0.95rem;" data-i18n="cert-contest-desc">Torneo por equipos de programación competitiva</small>
-        </div>
+      <div class="cert-card fade-in">
+        <span class="cert-badge-contest" data-i18n="cert-contest-place">Lugar 20 nacional</span>
+        <p class="cert-name">Coding Cup TecNM 2020</p>
+        <p class="cert-issuer" data-i18n="cert-issuer-2020">Tecnológico Nacional de México · Equipo «The Hackers»</p>
+        <p class="cert-date" data-i18n="cert-date-2020">6 de noviembre de 2020</p>
+        <a href="cursos/Reconocimiento%20CodingCup2020.pdf" target="_blank" rel="noopener" class="cert-link" data-i18n="cert-view">Ver certificado</a>
       </div>
-
-      <div class="cert-card fade-in fade-in-delay-3">
-        <div class="cert-icon"><span class="material-symbols-outlined" aria-hidden="true">verified</span></div>
-        <div class="cert-body">
-          <span class="cert-badge-contest" data-i18n="cert-contest-participation">Participación</span>
-          <p class="cert-name">TECNM Coding Cup 2019</p>
-          <p class="cert-issuer">Tecnológico Nacional de México</p>
-          <span class="cert-date">Mayo 2019</span><br/>
-          <small style="color:var(--text-subtle); font-size:0.95rem;" data-i18n="cert-contest-desc">Torneo por equipos de programación competitiva</small>
-        </div>
+      <div class="cert-card fade-in">
+        <span class="cert-badge-contest" data-i18n="cert-contest-participation">Concursante</span>
+        <p class="cert-name">Coding Cup TecNM 2021</p>
+        <p class="cert-issuer" data-i18n="cert-issuer-2021">Tecnológico Nacional de México · Equipo «AZTECODERS»</p>
+        <p class="cert-date" data-i18n="cert-date-2021">6 de noviembre de 2021</p>
+        <a href="cursos/Reconocimiento%20CodingCup2021.pdf" target="_blank" rel="noopener" class="cert-link" data-i18n="cert-view">Ver certificado</a>
       </div>
-
     </div>
 
-    <!-- Udemy -->
-    <div class="certs-divider fade-in"><span data-i18n="certs-cat-udemy"><span class="material-symbols-outlined" aria-hidden="true">school</span> Cursos Udemy & Especializaciones</span></div>
+    <h3 class="certs-divider fade-in" data-i18n="certs-cat-udemy">Cursos y especializaciones</h3>
     <div class="certs-grid" id="udemy-certs">
-
-      <div class="cert-card fade-in fade-in-delay-1">
-        <div class="cert-icon"><span class="material-symbols-outlined" aria-hidden="true">code</span></div>
-        <div class="cert-body">
-          <span class="cert-badge-platform">Udemy</span>
-          <p class="cert-name">Master ASP.NET MVC & EF (.NET 9)</p>
-          <p class="cert-issuer">Udemy</p>
-          <a href="assets/certs/udemy/Curso%20-%20Master%20ASP.NET%20MVC.pdf" target="_blank" rel="noopener" class="cert-link" style="margin-top:0.5rem;" data-i18n="cert-view">Ver certificado <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></a>
-        </div>
+      <div class="cert-card fade-in">
+        <span class="cert-badge-platform">Udemy</span>
+        <p class="cert-name">Master ASP.NET MVC y Entity Framework (.NET 9)</p>
+        <a href="assets/certs/udemy/Curso%20-%20Master%20ASP.NET%20MVC.pdf" target="_blank" rel="noopener" class="cert-link" data-i18n="cert-view">Ver certificado</a>
       </div>
-
-      <div class="cert-card fade-in fade-in-delay-2">
-        <div class="cert-icon"><span class="material-symbols-outlined" aria-hidden="true">code</span></div>
-        <div class="cert-body">
-          <span class="cert-badge-platform">Udemy</span>
-          <p class="cert-name">Master PHP, Laravel 10, POO y MVC</p>
-          <p class="cert-issuer">Udemy</p>
-          <a href="assets/certs/udemy/Curso%20-%20PHPSQLPOOMVCLaravel%20Derian.pdf" target="_blank" rel="noopener" class="cert-link" style="margin-top:0.5rem;" data-i18n="cert-view">Ver certificado <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></a>
-        </div>
+      <div class="cert-card fade-in">
+        <span class="cert-badge-platform">Udemy</span>
+        <p class="cert-name">Master PHP, Laravel 10, POO y MVC</p>
+        <a href="assets/certs/udemy/Curso%20-%20PHPSQLPOOMVCLaravel%20Derian.pdf" target="_blank" rel="noopener" class="cert-link" data-i18n="cert-view">Ver certificado</a>
       </div>
-
-      <div class="cert-card fade-in fade-in-delay-3">
-        <div class="cert-icon"><span class="material-symbols-outlined" aria-hidden="true">code</span></div>
-        <div class="cert-body">
-          <span class="cert-badge-platform">Udemy</span>
-          <p class="cert-name">Vue.js 3 + Firebase (Comp. API & Pinia)</p>
-          <p class="cert-issuer">Udemy</p>
-          <a href="assets/certs/udemy/Curso%20-%20Vuejs3%20MEVN%20Derian.pdf" target="_blank" rel="noopener" class="cert-link" style="margin-top:0.5rem;" data-i18n="cert-view">Ver certificado <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></a>
-        </div>
+      <div class="cert-card fade-in">
+        <span class="cert-badge-platform">Udemy</span>
+        <p class="cert-name">Vue.js 3 + Firebase (Composition API y Pinia)</p>
+        <a href="assets/certs/udemy/Curso%20-%20Vuejs3%20MEVN%20Derian.pdf" target="_blank" rel="noopener" class="cert-link" data-i18n="cert-view">Ver certificado</a>
       </div>
-
-      <div class="cert-card fade-in fade-in-delay-1">
-        <div class="cert-icon"><span class="material-symbols-outlined" aria-hidden="true">code</span></div>
-        <div class="cert-body">
-          <span class="cert-badge-platform">Udemy</span>
-          <p class="cert-name">Quasar Framework</p>
-          <p class="cert-issuer">Udemy</p>
-          <a href="assets/certs/udemy/Curso%20-%20Quasar%20Derian.pdf" target="_blank" rel="noopener" class="cert-link" style="margin-top:0.5rem;" data-i18n="cert-view">Ver certificado <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></a>
-        </div>
+      <div class="cert-card fade-in">
+        <span class="cert-badge-platform">Udemy</span>
+        <p class="cert-name">Quasar Framework</p>
+        <a href="assets/certs/udemy/Curso%20-%20Quasar%20Derian.pdf" target="_blank" rel="noopener" class="cert-link" data-i18n="cert-view">Ver certificado</a>
       </div>
-
     </div>
 
-    <!-- Formación académica -->
-    <div class="certs-divider fade-in"><span data-i18n="certs-cat-edu"><span class="material-symbols-outlined" aria-hidden="true">school</span> Formación académica</span></div>
+    <h3 class="certs-divider fade-in" data-i18n="certs-cat-edu">Formación académica</h3>
     <div class="certs-grid">
-      <div class="cert-card fade-in fade-in-delay-1">
-        <div class="cert-icon"><span class="material-symbols-outlined" aria-hidden="true">account_balance</span></div>
-        <div class="cert-body">
-          <span class="cert-badge-platform">ITV</span>
-          <p class="cert-name">Certificado de Egreso — Ing. en Sistemas Computacionales</p>
-          <p class="cert-issuer">Instituto Tecnológico de Veracruz</p>
-          <span class="cert-date">2018 — 2023</span><br/>
-          <a href="cursos/Certificado%20de%20egreso%20(1).pdf" target="_blank" rel="noopener" class="cert-link" style="margin-top:0.5rem;" id="cert-egreso-link" data-i18n="cert-view">
-            Ver certificado <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
-          </a>
-        </div>
+      <div class="cert-card fade-in">
+        <span class="cert-badge-platform">ITV</span>
+        <p class="cert-name" data-i18n="cert-egreso-name">Certificado de egreso — Ingeniería en Sistemas Computacionales</p>
+        <p class="cert-issuer">Instituto Tecnológico de Veracruz</p>
+        <p class="cert-date">2018 — 2023</p>
+        <a href="cursos/Certificado%20de%20egreso%20(1).pdf" target="_blank" rel="noopener" class="cert-link" id="cert-egreso-link" data-i18n="cert-view">Ver certificado</a>
       </div>
     </div>
-
   </div>
 </section>
 
 <section id="contact">
-  <div class="contact-orb"></div>
   <div class="container">
     <div class="contact-inner fade-in">
-      <p class="section-label" data-i18n="contact-label">Contacto</p>
-      <h2 class="section-title" data-i18n="contact-title">¿Hablamos?</h2>
-      <p class="section-desc" data-i18n="contact-desc">
-        Estoy disponible para proyectos freelance, consultoría o vacantes Full Stack / IA. ¡Envíame un mensaje!
-      </p>
-
-      <a href="mailto:cardenasmorteraderian@gmail.com" class="contact-email" id="contact-email">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-        cardenasmorteraderian@gmail.com
-      </a>
-
-      <div style="margin-top:1rem; color:var(--text-muted); font-size:0.95rem;">
-        <span class="material-symbols-outlined" aria-hidden="true">phone</span> +52 229-477-3377 · <span class="material-symbols-outlined" aria-hidden="true">location_on</span> Veracruz, México
+      <div>
+        <p class="section-label" data-i18n="contact-label">Contacto</p>
+        <h2 class="section-title" data-i18n="contact-title">Conversemos sobre tu equipo o tu proyecto</h2>
+        <p class="section-desc" data-i18n="contact-desc">Busco posiciones Full Stack en modalidad remota, híbrida en Ciudad de México o con reubicación. Puedes escribirme para conversar sobre mi experiencia o sobre una vacante.</p>
       </div>
-
-      <div class="contact-socials" style="margin-top:1.5rem;">
-        <a href="https://github.com/DerianCardenas" target="_blank" rel="noopener" class="social-link" id="contact-github">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-          GitHub
-        </a>
-        <a href="https://www.linkedin.com/in/derian-alexis-cardenas-mortera-329674171/" target="_blank" rel="noopener" class="social-link" id="contact-linkedin">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-          LinkedIn
-        </a>
-      </div>
+      <dl class="contact-list">
+        <div><dt data-i18n="contact-email-label">Correo</dt><dd><a href="mailto:cardenasmorteraderian@gmail.com" class="contact-email" id="contact-email">cardenasmorteraderian@gmail.com</a></dd></div>
+        <div><dt data-i18n="contact-phone-label">Teléfono</dt><dd><a href="tel:+522294773377">+52 229 477 3377</a></dd></div>
+        <div><dt data-i18n="fact-location-label">Ubicación</dt><dd data-i18n="fact-location">Veracruz, México</dd></div>
+        <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/derian-alexis-cardenas-mortera-329674171/" target="_blank" rel="noopener" id="contact-linkedin">Derian Alexis Cárdenas Mortera</a></dd></div>
+        <div><dt>GitHub</dt><dd><a href="https://github.com/DerianCardenas" target="_blank" rel="noopener" id="contact-github">github.com/DerianCardenas</a></dd></div>
+      </dl>
     </div>
   </div>
 </section>

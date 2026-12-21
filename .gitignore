@@ -18,6 +18,8 @@ npm-debug.log*
 *.md
 !README.md
 !AGENTS.md
+!docs/
+!docs/*.md
 
 # Datos del portfolio (uso interno)
 portfolio-data.md
