@@ -119,7 +119,7 @@
       <p class="profile-current" data-i18n="profile-current">Desarrollo OrbitalOne (Maeda-OS), una plataforma de operación logística con integraciones a Odoo y Webfleet, sobre .NET 10, PostgreSQL y Vue 3.</p>
       <div class="profile-metrics">
         <div><strong>2023</strong><span data-i18n="profile-years">inicio en BePartners</span></div>
-        <div><strong>10</strong><span data-i18n="profile-projects">proyectos documentados</span></div>
+        <div><strong>11</strong><span data-i18n="profile-projects">proyectos documentados</span></div>
       </div>
       <ul class="profile-areas">
         <li data-i18n="profile-area-1">Sector público: movilidad, educación y compras</li>
@@ -435,6 +435,36 @@
           <span class="project-period" data-i18n="proj-efinance-period">Proyecto personal</span>
         </div>
       </article>
+
+      <!-- 10. DragonRecomp (PERSONAL) -->
+      <article class="project-card fade-in visible" data-type="personal" data-project="dragonrecomp">
+        <div class="proj-carousel-container"></div>
+        <div class="project-card-top">
+          <div class="project-card-tags">
+            <span class="tag-type tag-personal" data-i18n="tag-personal">Personal</span>
+          </div>
+          <h3 class="project-title" data-i18n="proj-dragonrecomp-title">DragonRecomp — Recompilador Estático de Consolas Clásicas</h3>
+          <div class="project-summary-box" data-i18n="proj-dragonrecomp-summary">Herramienta personal que convierte juegos de consolas clásicas en ejecutables nativos de Windows y Linux mediante recompilación estática. Cubre diez plataformas, de NES y Game Boy a PlayStation 1 y PSP, e incluye una aplicación de escritorio para detectar, recompilar y exportar cada juego.</div>
+          <div class="project-contribution"><h4 data-i18n="contribution-label">Mi aportación</h4><ul data-i18n="proj-dragonrecomp-highlights"><li>Diez plataformas: procesador, video y audio de cada consola</li><li>Recompiladores que generan C a partir del código de máquina</li><li>DragonRecomp Studio: detección automática y paquetes portables</li></ul></div>
+          <details class="project-details"><summary data-i18n="project-details">Mi aportación y detalles técnicos</summary><p class="project-desc" data-i18n="proj-dragonrecomp-desc">
+            <strong>Cómo funciona el proyecto</strong><br/>Un emulador traduce cada instrucción mientras se juega. DragonRecomp analiza el código del juego una sola vez, reconstruye su flujo de control y lo convierte en C que se compila como programa nativo. Los gráficos y el audio se siguen leyendo del archivo original del usuario: el proyecto no incluye ni distribuye juegos.<br/><br/><strong>Qué construí y cómo</strong><br/>• Para cada consola implementé un intérprete del procesador (6502, 65816, SM83, ARM7TDMI, Z80, HuC6280, M68000, ARM946E-S, MIPS Allegrex y R3000A), el bus de memoria, el video y el audio, cubiertos por suites de pruebas unitarias; en NES y Game Boy también se validan con ROMs de prueba públicas como nestest y blargg.<br/>• Construí un recompilador por plataforma que recorre el código, arma el grafo de control y emite funciones en C99. Cuando una ruta no puede resolverse de forma estática, el runtime recurre al intérprete.<br/>• Desarrollé DragonRecomp Studio en C++ con Dear ImGui y SDL3: detecta la consola y el juego, ejecuta la recompilación, permite probar el resultado y exporta paquetes portables para Windows y Linux, con guardado de partida, estados rápidos y soporte de mandos.<br/>• Lo desarrollo con especificaciones por fase, decisiones de arquitectura documentadas y agentes de código, con integración continua que compila y prueba el proyecto sin ROMs comerciales.<br/><br/><strong>Verificación y estado</strong><br/>Un juego solo cuenta como recompilado cuando su reporte indica que nunca recurrió al intérprete. Super Mario Bros. y Donkey Kong de NES, este último comparado por hash de imagen, y varios títulos de SNES, Master System y PC Engine corren en modo nativo. En PSP, dos juegos comerciales arrancan con salida idéntica entre intérprete y código nativo. Otros juegos todavía corren en modo intérprete. El proyecto sigue en desarrollo: actualmente estabilizo los runtimes de PS1, PSP y Nintendo DS y preparo el soporte de Nintendo 64.
+          </p><div class="project-context"><h4 data-i18n="context-label">El reto y cómo lo abordé</h4><p data-i18n="proj-dragonrecomp-context">Cada consola tiene un procesador y un hardware distintos, y un juego puede saltar a direcciones que solo se conocen en ejecución. Separé lo común, como el decodificador MIPS, el rasterizador 3D, los estados guardados y la localización de juegos por SHA-1, de lo específico de cada plataforma, y conservé el intérprete como respaldo verificable para las rutas que el análisis estático no resuelve.</p></div></details>
+        </div>
+        <div class="project-tech">
+          <span>C++20</span>
+          <span>C99</span>
+          <span>CMake</span>
+          <span>SDL3</span>
+          <span>Dear ImGui</span>
+          <span>GitHub Actions</span>
+          <span>Windows / Linux</span>
+        </div>
+        <div class="project-footer">
+          <span class="project-status" data-i18n="proj-developing">En desarrollo</span>
+          <span class="project-period" data-i18n="proj-dragonrecomp-period">Nov 2026 — actual</span>
+        </div>
+      </article>
+
 
     </div>
   </div>

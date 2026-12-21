@@ -36,9 +36,11 @@ Antes participé en **Control Ganadero** (enero a julio de 2023, residencias pro
 
 La mayor parte de este trabajo está en repositorios privados de clientes. El portafolio describe mi aportación dentro de cada equipo; los sistemas no necesariamente tienen acceso público.
 
-## Proyecto personal
+## Proyectos personales
 
 **EFINANCE** es una aplicación de finanzas personales que desarrollo de extremo a extremo con Vue 3, TypeScript, .NET 10 y PostgreSQL. Incluye movimientos y transferencias con integridad de saldos, presupuestos, metas e importación de estados de cuenta en PDF, CSV, OFX, QIF, XML y JSON.
+
+**DragonRecomp** es un recompilador estático en C++20 que convierte juegos de diez consolas clásicas (NES, SNES, Game Boy / Color, Game Boy Advance, Master System / Game Gear, PC Engine, Genesis, Nintendo DS, PSP y PlayStation 1) en ejecutables nativos de Windows y Linux. Incluye intérpretes de cada procesador, recompiladores que generan C99 y DragonRecomp Studio, una aplicación con Dear ImGui y SDL3 que detecta, recompila y exporta cada juego. No incluye ni distribuye juegos: el usuario aporta su propia copia. Está en desarrollo; algunos juegos ya corren en modo nativo y otros todavía en modo intérprete.
 
 ## Formación
 
@@ -50,7 +52,7 @@ La mayor parte de este trabajo está en repositorios privados de clientes. El po
 
 ## English summary
 
-Full Stack Developer at BePartners (Veracruz, Mexico) since January 2023, building government and enterprise web systems with Vue 3, TypeScript, C# / .NET and PostgreSQL, plus Laravel, React/Next.js and AI agents built on the Anthropic Claude API. Open to remote roles, hybrid roles in Mexico City, or relocation. The [portfolio](https://deriancardenas.github.io/deriancardenas/) is available in Spanish and English.
+Full Stack Developer at BePartners (Veracruz, Mexico) since January 2023, building government and enterprise web systems with Vue 3, TypeScript, C# / .NET and PostgreSQL, plus Laravel, React/Next.js and AI agents built on the Anthropic Claude API. Personal projects include EFINANCE, a personal finance app, and DragonRecomp, a C++20 static recompiler that turns games from ten classic consoles into native Windows and Linux executables. Open to remote roles, hybrid roles in Mexico City, or relocation. The [portfolio](https://deriancardenas.github.io/deriancardenas/) is available in Spanish and English.
 
 ---
 
