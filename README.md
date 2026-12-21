@@ -1,45 +1,59 @@
 # Derian Alexis Cárdenas Mortera
 
-**Full Stack Developer · Veracruz, México**
+**Full Stack Developer en BePartners · Veracruz, México**
 
-Desarrollo software para procesos con reglas de negocio complejas: trámites gubernamentales, gestión escolar, firma de documentos y plataformas empresariales. Trabajo en **BePartners desde enero de 2023**, con experiencia en frontend, backend, bases de datos y agentes de IA.
+Desarrollo sistemas web para procesos con reglas de negocio exigentes: trámites gubernamentales, gestión académica, firma electrónica, plataformas SaaS y agentes de IA. Trabajo en **BePartners desde enero de 2023** y participo en el ciclo completo de cada módulo: requerimientos, modelo de datos, API, interfaz, pruebas y puesta en producción.
 
-Me enfoco en convertir los requisitos de cada operación en interfaces claras, componentes reutilizables y flujos que acompañen el trabajo de los usuarios, desde la captura de información hasta su revisión y aprobación.
+Disponible para posiciones Full Stack en modalidad remota, híbrida en Ciudad de México o con reubicación.
 
-[LinkedIn](https://www.linkedin.com/in/derian-alexis-cardenas-mortera-329674171/) · [Correo](mailto:cardenasmorteraderian@gmail.com)
+[Portafolio](https://deriancardenas.github.io/deriancardenas/) · [LinkedIn](https://www.linkedin.com/in/derian-alexis-cardenas-mortera-329674171/) · [Correo](mailto:cardenasmorteraderian@gmail.com)
 
-## Tecnologías con las que trabajo
+## Tecnologías
 
 | Área | Tecnologías |
 | --- | --- |
-| Frontend | Vue 3, TypeScript, JavaScript, Quasar, HTML y CSS |
-| Backend | C# / .NET, PHP / Laravel |
-| Datos | PostgreSQL, procedimientos almacenados y optimización de consultas |
-| Arquitectura e integración | Clean Architecture, plataformas SaaS, autenticación y control de acceso |
-| Inteligencia artificial | Agentes conversacionales, negociación y monitoreo de procesos |
+| Frontend | Vue 3, TypeScript, Pinia, Quasar, PrimeVue, React, Next.js |
+| Backend | C# / .NET 9 y 10, ASP.NET Core, EF Core, ADO.NET, PHP / Laravel 10, Node.js, Fastify |
+| Datos | PostgreSQL, MySQL, procedimientos almacenados, optimización de consultas, multitenancy por esquema |
+| Cloud y entrega | Azure, AWS S3, Cloudflare R2, Docker, GitHub Actions, ambientes de desarrollo, QA, sandbox y producción |
+| Pruebas | xUnit, Vitest, Playwright, pgTAP, pruebas de estrés y concurrencia |
+| IA aplicada | Anthropic Claude API, OpenAI API, MCP, Human-in-the-Loop, agentes programados |
 
-## Experiencia y aportaciones
+## Proyectos en BePartners
 
-Estos son algunos de los proyectos en los que he participado en BePartners y el alcance de mi trabajo:
+| Periodo | Proyecto | Mi aportación |
+| --- | --- | --- |
+| Nov 2026 — actual | **OrbitalOne (Maeda-OS)** | Planeación de servicios, gestión logística y rastreo GPS con integraciones a Odoo y Webfleet. Backend .NET 10 con control de concurrencia y pruebas de estrés. |
+| Ago 2026 — actual | **DSIGNR** | Me incorporé a un producto existente: autenticación propia, Stripe y permisos por plan, biblioteca privada en Cloudflare R2 y herramientas de producción para impresión DTF. |
+| Jun — Ago 2026 | **SICROP** | Tres agentes de IA para un sistema de compras: solicitudes por conversación, asistencia de negociación y monitor programado. Las alertas señalan posibles anomalías para revisión humana. |
+| Ene — Jun 2026 | **COD** | Firmas múltiples y externas, compartición de documentos con 2FA, representación de firmas, backoffice, borradores y bandejas en un SaaS multitenant. |
+| Oct 2025 — Ene 2026 | **U3M** | Titulación y cobros de principio a fin. En pantallas clave, la carga bajó de 6–8 segundos a cerca de 2 segundos al optimizar consultas en PostgreSQL. |
+| Nov 2024 — Oct 2025 | **SEMOV Edomex** | Motor de formularios dinámicos para 23 trámites, expedientes, flujos de revisión y firma, autenticación y operación de concesiones. Pagos, formas valoradas y documentos finales estuvieron a cargo de otro integrante del equipo. |
+| 2023 — 2024 | **SICSSE** | Aprobaciones multinivel y bandejas adaptadas por rol para compras y almacenes. |
+| 2023 — 2024 | **SEJ Jalisco** | Asignación docente, autenticación, calificaciones y asistencias, con acceso adaptado a los roles del sistema. |
 
-- **SEMOV Edomex:** desarrollé formularios dinámicos para 23 trámites, gestión de expedientes, flujos de revisión y firma digital, además de autenticación y operación de concesiones. Los módulos de pagos, formas valoradas y documentos finales estuvieron a cargo de otro integrante del equipo.
-- **SEJ Jalisco:** participé en módulos de asignación docente, autenticación, calificaciones y asistencias, con acceso adaptado a los roles del sistema.
-- **SICROP:** trabajé en tres agentes de IA —conversacional, negociación y monitor— para procesos de compras. Las alertas del monitor señalan posibles anomalías para revisión humana.
-- **COD:** implementé funciones de firmas múltiples y externas, compartición de documentos con 2FA, representación de firmas, backoffice, borradores y bandejas.
-- **U3M:** participé en titulación y cobros, y optimicé consultas PostgreSQL para reducir los tiempos de carga de 6–8 segundos a aproximadamente 2 segundos en pantallas clave.
-- **SICSSE:** trabajé en aprobaciones multinivel y bandejas adaptadas por rol.
-- **DSIGNR:** me incorporé a un producto existente para trabajar en Google OAuth, recuperación de acceso, Cloudflare R2 y administración. El producto continúa en desarrollo.
-- **Control Ganadero:** participé en captura operativa y dashboards de un producto que fue entregado y comercializado.
+Antes participé en **Control Ganadero** (enero a julio de 2023, residencias profesionales): captura operativa de pesaje, alimentación y ventas, y tableros gerenciales en un producto que fue entregado y comercializado.
 
-Buena parte de mi experiencia está en proyectos privados. Aquí describo mis aportaciones dentro de cada equipo; sus repositorios y sistemas no necesariamente tienen acceso público.
+La mayor parte de este trabajo está en repositorios privados de clientes. El portafolio describe mi aportación dentro de cada equipo; los sistemas no necesariamente tienen acceso público.
 
 ## Proyecto personal
 
-**EFINANCE** es mi proyecto de gestión financiera, actualmente en desarrollo. Incluye registro de movimientos e importación de estados de cuenta en PDF.
+**EFINANCE** es una aplicación de finanzas personales que desarrollo de extremo a extremo con Vue 3, TypeScript, .NET 10 y PostgreSQL. Incluye movimientos y transferencias con integridad de saldos, presupuestos, metas e importación de estados de cuenta en PDF, CSV, OFX, QIF, XML y JSON.
 
-## Contacto
+## Formación
 
-Puedes escribirme para conversar sobre mi experiencia, proyectos u oportunidades profesionales:
+- Ingeniería en Sistemas Computacionales, Instituto Tecnológico de Veracruz (2018 — 2023).
+- Cofundador y tutor de CodTI-Web, comunidad de desarrollo web del ITV, con más de 100 estudiantes.
+- Tutor de programación en PALPROG (agosto 2021 — diciembre 2022), asesoría en Java y Python.
+- Concursante en la Coding Cup TecNM 2020 y 2021.
+- Idiomas: español nativo; inglés B1.
 
-- **Correo:** [cardenasmorteraderian@gmail.com](mailto:cardenasmorteraderian@gmail.com)
-- **LinkedIn:** [Derian Alexis Cárdenas Mortera](https://www.linkedin.com/in/derian-alexis-cardenas-mortera-329674171/)
+## English summary
+
+Full Stack Developer at BePartners (Veracruz, Mexico) since January 2023, building government and enterprise web systems with Vue 3, TypeScript, C# / .NET and PostgreSQL, plus Laravel, React/Next.js and AI agents built on the Anthropic Claude API. Open to remote roles, hybrid roles in Mexico City, or relocation. The [portfolio](https://deriancardenas.github.io/deriancardenas/) is available in Spanish and English.
+
+---
+
+### Sobre este repositorio
+
+Este repositorio contiene el código del portafolio publicado con GitHub Pages: HTML, CSS y JavaScript sin dependencias ni paso de compilación. La guía para ejecutarlo, editar contenido y publicar cambios está en [`docs/DESARROLLO.md`](docs/DESARROLLO.md), y las decisiones de diseño en [`docs/DISENO.md`](docs/DISENO.md).

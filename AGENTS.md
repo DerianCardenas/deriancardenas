@@ -20,14 +20,16 @@ Este repositorio contiene el portfolio de Derian Alexis Cárdenas Mortera, Full 
 - Explicar los proyectos ampliamente. No sustituir los casos completos por tarjetas escuetas ni recortar las aportaciones para ahorrar espacio.
 - Los popups están autorizados: existe un diálogo nativo compartido para leer cada caso.
 - Respetar temas claro y oscuro y comportamiento móvil.
-- Usar iconos Material Design, sin emojis decorativos. Los logotipos SVG de GitHub y LinkedIn son marcas, no emojis.
+- Diseño formal empresarial y moderno (solicitado en diciembre de 2026): IBM Plex Sans/Mono, acento azul único, superficies planas. Sin eslóganes, degradados, orbes ni iconos decorativos; ver `docs/DISENO.md`.
+- Usar iconos Material Design solo donde aportan función, sin emojis. Los logotipos SVG de GitHub y LinkedIn son marcas, no emojis.
 - Mantener español e inglés coherentes.
 
 ## Mapa de archivos y comportamiento
 
 - `index.html`: contenido base, tarjetas, secciones, certificados y `#project-dialog`.
-- `css/style.css`: variables de color, layout, breakpoints, tipografía y estilos del diálogo.
-- `js/translations.js`: `i18nData.es` y `.en`. Hay bloques `Object.assign` al final que sobrescriben valores anteriores; editar la definición efectiva.
+- `css/style.css`: tokens de color y tipografía, layout, breakpoints y estilos del diálogo. Las decisiones de diseño están en `docs/DISENO.md`.
+- `docs/DESARROLLO.md`: ejecución, edición de contenido, validación y publicación.
+- `js/translations.js`: `i18nData.es` y `.en`, con una sola definición por clave (se consolidó en diciembre de 2026; ya no hay bloques `Object.assign`). El texto en `index.html` es el respaldo en español sin JavaScript: mantener ambos sincronizados.
 - `js/main.js`: persistencia de tema/idioma, filtros, navegación, carruseles opcionales y casos completos.
 - `assets/fonts/material-symbols-outlined.ttf`: subconjunto local de Material Symbols. Solo contiene los iconos descargados; añadir un nombre de icono nuevo exige ampliar la fuente.
 - `assets/fonts/LICENSE-material-icons.txt`: licencia Apache 2.0; conservarla al redistribuir los iconos.
@@ -53,9 +55,26 @@ Mantener estas distinciones:
 - SICSSE: aprobaciones y bandejas condicionadas por roles y estados, incluidos usuarios con varios roles, rechazos justificados y operaciones de almacén, transferencias y activos fijos. La capacidad de al menos 500 operaciones diarias es de diseño; no convertirla en tráfico observado.
 - DSIGNR: incorporación a un producto existente; no atribuir toda la plataforma a Derian. Sus aportaciones confirmadas incluyen autenticación propia, Stripe y permisos por plan, biblioteca privada en Cloudflare R2, búsqueda y paginación, Pliego Studio, Clean Studio, Halftone Studio, notificaciones SSE y webhooks idempotentes. La mejora aproximada de 22 cm a 19.5 cm pertenece a un caso de prueba del algoritmo de acomodo, no a todos los trabajos. Continúa en desarrollo.
 - Control Ganadero: participación en captura operativa y dashboards; producto entregado y comercializado.
+- OrbitalOne (Maeda-OS): proyecto en curso desde noviembre de 2026 para Transportes Maeda. Datos tomados del CV definitivo de diciembre de 2026: planeación de servicios, gestión logística y rastreo GPS con Odoo y Webfleet; backend .NET 10 con ADO.NET/Npgsql y PostgreSQL 16+, orden estricto de bloqueos, guardas de validación y pruebas de estrés; frontend Vue 3, TypeScript y PrimeVue con Spec-Driven Development; promoción por ambientes en Azure; pruebas con xUnit, pgTAP, Vitest y Playwright. No ampliar sin confirmación.
 - EFINANCE: proyecto personal desarrollado de extremo a extremo con Vue 3, TypeScript, .NET 10, CQRS/MediatR, EF Core y PostgreSQL. Incluye movimientos, transferencias con integridad de saldos, presupuestos, metas, TOTP, Stripe e importadores PDF de Nu y Plata, además de CSV, OFX, QIF, XML y JSON. Sin enlace público activo; no recuperar demos antiguas sin verificar. Las cantidades de pruebas son una fotografía de la documentación local y deben volver a comprobarse antes de presentarlas como estado actual.
 
 No inventar resultados, clientes, métricas, responsabilidades ni enlaces públicos. Si una ampliación requiere hechos nuevos, pedirlos al usuario. Conservar la información ya documentada al mejorar su redacción.
+
+## Datos pendientes de confirmar (diciembre de 2026)
+
+El CV definitivo de diciembre de 2026 difiere del sitio en estos puntos. El sitio conserva su versión hasta que Derian confirme:
+
+- Inicio en BePartners: el sitio dice enero de 2023; el CV dice agosto de 2023 (y a la vez fecha SICSSE/SEJ desde junio de 2023).
+- Control Ganadero: el sitio lo presenta como residencias profesionales; el CV lo lista como empleo separado sin empresa.
+- Fechas de SICSSE y SEJ (el CV dice junio 2023 – noviembre 2024).
+- U3M: el sitio dice 6–8 s a cerca de 2 s; el CV dice 5 s a 2 s (60 %).
+- SICROP: el sitio describe Hono/TypeScript con Laravel/MySQL; el CV dice .NET y PostgreSQL.
+- SEJ y SICSSE: el CV usa cifras de población y transacciones que este documento pide no presentar como métricas personales.
+- COD: el CV menciona JWT en cookies HttpOnly e IA configurable por tenant; no está en la lista de aportaciones confirmadas.
+- DSIGNR: si corre en Azure o en Vercel/Railway.
+- Título en BePartners (Full Stack Developer o Full Stack Software Engineer) y nivel de inglés (B1 o B1/B2).
+- CodTI-Web: el sitio dice 2018–2023; el CV dice julio 2022 – diciembre 2023.
+- Coding Cup: los PDF confirman las ediciones 2020 (6 nov 2020, equipo The Hackers) y 2021 (6 nov 2021, equipo AZTECODERS). El CV menciona lugares 5.º y 20.º nacional; el sitio atribuye el 20.º a 2020. Falta confirmar a qué edición corresponde el 5.º lugar.
 
 ## Fuentes locales para investigar proyectos
 
