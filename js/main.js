@@ -173,6 +173,7 @@ const PROJECT_IMAGES = {
   'control-escolar-sej': [],
   'ganado':              [],
   'mifinanza':           [],
+  'dragonrecomp':        [],
   'ai-agents':           [],
   'solitario':           [],
   'mangareader':         [],
